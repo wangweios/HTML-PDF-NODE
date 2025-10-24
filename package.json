@@ -1,0 +1,16 @@
+{
+  "name": "html-to-pdf-converter",
+  "version": "1.0.0",
+  "description": "批量将HTML转换为PDF并打包",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "mysql2": "^3.6.0",
+    "puppeteer": "^21.0.0",
+    "archiver": "^5.3.1",
+    "dotenv": "^16.3.1",
+    "fs-extra": "^11.1.1"
+  }
+}
